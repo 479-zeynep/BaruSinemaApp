@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#0C0C12">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="20dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="BARÜ"
+                android:textColor="#FFD700"
+                android:textSize="26sp"
+                android:textStyle="bold" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=" CINE 🍿"
+                android:textColor="#E50914"
+                android:textSize="26sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#1E1E2E"
+            android:padding="15dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="4dp"
+                android:text="• Sinema Bileti: 150 TL\n• 3D Sinema Gözlüğü: 40 TL\n• Büyük Boy Popcorn: 90 TL\n• Buzlu Soğuk Kola: 60 TL\n• BARÜ Öğrenci İndirimi: %20"
+                android:textColor="#BCBCC4"
+                android:textSize="13sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📊 GÜNCEL FİYAT TARİFESİ"
+                android:textColor="#FFD700"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginBottom="8dp"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#161622"
+            android:padding="20dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🎬 Hangi Efsane Filmi İzliyoruz?"
+                android:textColor="#BCBCC4"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp"/>
+            <Spinner
+                android:id="@+id/spinnerFilmler"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="16dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="⏰ Kaç Seansına Bilet Keselim?"
+                android:textColor="#BCBCC4"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp"/>
+            <Spinner
+                android:id="@+id/spinnerSeanslar"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="20dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🍿 Ekstra Seçenekler"
+                android:textColor="#FFD700"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp"/>
+
+            <CheckBox
+                android:id="@+id/chkGozluk"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:text="3D Sinema Gözlüğü İstiyorum (+40 TL)"
+                android:textColor="#FFFFFF"
+                android:layout_marginBottom="6dp"/>
+
+            <CheckBox
+                android:id="@+id/chkMisir"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:text="Büyük Boy Popcorn (+90 TL)"
+                android:textColor="#FFFFFF"
+                android:layout_marginBottom="6dp"/>
+
+            <CheckBox
+                android:id="@+id/chkKola"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:text="Buzlu Soğuk Kola (+60 TL)"
+                android:textColor="#FFFFFF"
+                android:layout_marginBottom="20dp"/>
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/switchOgrenci"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:text="🎓 Öğrenciyim (BARÜ İndirimi %20)"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:layout_marginBottom="20dp"
+                android:thumbTint="#E50914"
+                android:trackTint="#555568"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🎫 Kaç Kişi Gidiyorsunuz?"
+                android:textColor="#BCBCC4"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp"/>
+
+            <EditText
+                android:id="@+id/txtBiletAdet"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:hint="Örn: 1"
+                android:importantForAutofill="no"
+                android:textColorHint="#555568"
+                android:textColor="#FFFFFF"
+                android:inputType="number"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:background="#222232"
+                android:layout_marginBottom="20dp"/>
+
+            <Button
+                android:id="@+id/btnBiletKes"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="FESTİVAL BİLETİNİ HAZIRLA 🚀"
+                android:backgroundTint="#E50914"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/kartBiletOzeti"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#8B5CF6"
+            android:padding="20dp"
+            android:visibility="gone"
+            android:layout_marginTop="10dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🎉 SİNEMA BİLETİNİZ TELEFONDA!"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginBottom="12dp"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#FFFFFF"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:id="@+id/lblOzetFilm"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Film: -"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:id="@+id/lblOzetSeans"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Seans: -"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:id="@+id/lblOzetEkstralar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Seçenekler: Yok"
+                android:textColor="#FFD700"
+                android:textSize="15sp"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:id="@+id/lblOzetIndirim"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="İndirim: Yok"
+                android:textColor="#E0E0E0"
+                android:textSize="14sp"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:id="@+id/lblOzetTutar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Hesap: 0 TL"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:gravity="end"/> </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
